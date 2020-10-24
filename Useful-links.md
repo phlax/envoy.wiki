@@ -8,6 +8,7 @@ links to docs/tutorials/discussions and related software for Envoy
 ### go-control-plane
 
 - https://medium.com/@salmaan.rashid/envoy-control-plane-hello-world-2f49b2865f29
+- https://github.com/mnaboka/envoy-control-plane-example
 
 ### grpc
 
