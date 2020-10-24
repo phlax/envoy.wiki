@@ -12,6 +12,8 @@
 
 ### Dynamic configuration
 
+### Edge proxy
+
 ### Endpoint discovery service (EDS)
 
 ### Extensible discovery service (xDS)
@@ -20,9 +22,13 @@
 
 ### Filter
 
+### Front proxy
+
 ### gRPC
 
 ### Listener discovery service (LDS)
+
+### Middle proxy
 
 ### Route discovery service (RDS)
 
