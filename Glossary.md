@@ -14,6 +14,8 @@
 
 ### Edge proxy
 
+### Egress
+
 ### Endpoint discovery service (EDS)
 
 ### Extensible discovery service (xDS)
@@ -25,6 +27,8 @@
 ### Front proxy
 
 ### gRPC
+
+### Ingress
 
 ### Listener discovery service (LDS)
 
