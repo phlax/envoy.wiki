@@ -4,6 +4,8 @@
 
 ### Downstream
 
+### Dynamic configuration
+
 ### Endpoint discovery service (EDS)
 
 ### Extensible discovery service (xDS)
@@ -13,6 +15,8 @@
 ### Listener discovery service (LDS)
 
 ### Route discovery service (RDS)
+
+### Static configuration
 
 ### Upstream
 
