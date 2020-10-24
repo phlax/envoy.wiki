@@ -1,5 +1,10 @@
 links to docs/tutorials/discussions and related software for Envoy
 
+### protobuf
+
+- https://github.com/envoyproxy/protoc-gen-validate
+- https://github.com/chrusty/protoc-gen-jsonschema
+
 ### grpc
 
 - https://www.aapelivuorinen.com/blog/2020/08/01/envoy-json-grpc-transcoding/
