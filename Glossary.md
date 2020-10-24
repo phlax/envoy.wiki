@@ -2,6 +2,8 @@
 
 ### Circuit breaker
 
+### Cluster
+
 ### Cluster discovery service (CDS)
 
 ### Control plane
@@ -30,9 +32,13 @@
 
 ### Ingress
 
+### Listener
+
 ### Listener discovery service (LDS)
 
 ### Middle proxy
+
+### Route
 
 ### Route discovery service (RDS)
 
