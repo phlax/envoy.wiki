@@ -1,5 +1,7 @@
 ### Aggregated discovery service (ADS)
 
+### Circuit breaker
+
 ### Cluster discovery service (CDS)
 
 ### Control plane
@@ -20,7 +22,11 @@
 
 ### Route discovery service (RDS)
 
+### Sidecar
+
 ### Static configuration
+
+### Typed config
 
 ### Upstream
 
