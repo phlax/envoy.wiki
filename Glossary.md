@@ -42,6 +42,8 @@
 
 ### Route discovery service (RDS)
 
+### Service mesh
+
 ### Sidecar
 
 ### Static configuration
