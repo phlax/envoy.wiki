@@ -2,6 +2,10 @@
 
 ### Cluster discovery service (CDS)
 
+### Control plane
+
+### Data plane
+
 ### Downstream
 
 ### Dynamic configuration
