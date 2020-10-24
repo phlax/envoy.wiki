@@ -4,6 +4,12 @@ links to docs/tutorials/discussions and related software for Envoy
 
 - https://www.aapelivuorinen.com/blog/2020/08/01/envoy-json-grpc-transcoding/
 
+### wasm
+
+- https://github.com/proxy-wasm/proxy-wasm-cpp-sdk
+- https://github.com/tetratelabs/envoy-wasm-rust-sdk
+- https://github.com/tetratelabs/proxy-wasm-go-sdk
+
 ### tooling
 
 - https://envoylint.com/
