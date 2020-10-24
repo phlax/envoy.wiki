@@ -16,6 +16,10 @@
 
 ### Extensible discovery service (xDS)
 
+### Extension
+
+### Filter
+
 ### gRPC
 
 ### Listener discovery service (LDS)
