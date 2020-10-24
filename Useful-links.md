@@ -1,6 +1,6 @@
 links to docs/tutorials/discussions and related software for Envoy
 
-### walkthroughs
+### grpc
 
 - https://www.aapelivuorinen.com/blog/2020/08/01/envoy-json-grpc-transcoding/
 
@@ -8,6 +8,9 @@ links to docs/tutorials/discussions and related software for Envoy
 
 - https://github.com/proxy-wasm/proxy-wasm-cpp-sdk
 - https://github.com/tetratelabs/envoy-wasm-rust-sdk
+- https://blog.red-badger.com/extending-istio-with-rust-and-webassembly
+- https://antweiss.com/blog/extending-envoy-with-wasm-and-rust/
+- https://banzaicloud.com/blog/envoy-wasm-filter/
 - https://github.com/tetratelabs/proxy-wasm-go-sdk
 
 ### tooling
