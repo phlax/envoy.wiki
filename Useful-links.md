@@ -5,10 +5,11 @@ links to docs/tutorials/discussions and related software for Envoy
 - https://github.com/envoyproxy/protoc-gen-validate
 - https://github.com/chrusty/protoc-gen-jsonschema
 
-### go-control-plane
+### control planes
 
 - https://medium.com/@salmaan.rashid/envoy-control-plane-hello-world-2f49b2865f29
 - https://github.com/mnaboka/envoy-control-plane-example
+- https://www.solo.io/blog/building-a-control-plane-for-envoy/
 
 ### grpc
 
