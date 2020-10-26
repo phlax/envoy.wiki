@@ -1,5 +1,7 @@
 ### Aggregated discovery service (ADS)
 
+### Backend
+
 ### Circuit breaker
 
 ### Cluster
@@ -45,6 +47,8 @@
 ### Route
 
 ### Route discovery service (RDS)
+
+### Secrets discovery service (SDS)
 
 ### Service mesh
 
