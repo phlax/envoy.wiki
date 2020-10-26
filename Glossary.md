@@ -14,6 +14,8 @@
 
 ### Dynamic configuration
 
+### East-west traffic
+
 ### Edge proxy
 
 ### Egress
@@ -37,6 +39,8 @@
 ### Listener discovery service (LDS)
 
 ### Middle proxy
+
+### North-south traffic
 
 ### Route
 
