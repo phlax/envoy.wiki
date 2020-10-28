@@ -11,6 +11,10 @@ links to docs/tutorials/discussions and related software for Envoy
 - https://github.com/mnaboka/envoy-control-plane-example
 - https://www.solo.io/blog/building-a-control-plane-for-envoy/
 
+### fs-based dynamic config
+
+- https://www.katacoda.com/envoyproxy/scenarios/file-based-dynamic-routing-configuration
+
 ### grpc
 
 - https://www.aapelivuorinen.com/blog/2020/08/01/envoy-json-grpc-transcoding/
