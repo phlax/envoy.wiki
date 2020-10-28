@@ -36,3 +36,7 @@ links to docs/tutorials/discussions and related software for Envoy
 ### concepts
 
 - https://blog.envoyproxy.io/service-mesh-data-plane-vs-control-plane-2774e720f7fc
+
+### reviews
+
+- https://alex.dzyoba.com/blog/envoy/
