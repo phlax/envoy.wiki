@@ -8,6 +8,7 @@ links to docs/tutorials/discussions and related software for Envoy
 ### control planes
 
 - https://medium.com/@salmaan.rashid/envoy-control-plane-hello-world-2f49b2865f29
+- https://medium.com/@salmaan.rashid/envoy-discovery-hello-world-d3e44d19603d
 - https://github.com/mnaboka/envoy-control-plane-example
 - https://www.solo.io/blog/building-a-control-plane-for-envoy/
 
