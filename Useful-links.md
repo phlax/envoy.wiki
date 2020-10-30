@@ -11,6 +11,7 @@ links to docs/tutorials/discussions and related software for Envoy
 - https://medium.com/@salmaan.rashid/envoy-discovery-hello-world-d3e44d19603d
 - https://github.com/mnaboka/envoy-control-plane-example
 - https://www.solo.io/blog/building-a-control-plane-for-envoy/
+- https://blog.envoyproxy.io/the-universal-data-plane-api-d15cec7a
 
 ### fs-based dynamic config
 
