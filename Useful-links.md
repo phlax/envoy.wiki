@@ -42,3 +42,7 @@ links to docs/tutorials/discussions and related software for Envoy
 ### reviews
 
 - https://alex.dzyoba.com/blog/envoy/
+
+### mtls
+
+- https://stackoverflow.com/questions/64567201/configuring-envoy-to-skip-mtls-on-a-specific-http-route
