@@ -1,5 +1,9 @@
 links to docs/tutorials/discussions and related software for Envoy
 
+### architecture
+
+- https://anchor.fm/hnasr/episodes/Envoy-Proxy-Crash-Course--Architecture--L7--L4-Proxying--HTTP2--Enabling-TLS-1-21-3-and-more-eit5tg/a-a335nt8
+
 ### protobuf
 
 - https://github.com/envoyproxy/protoc-gen-validate
