@@ -42,6 +42,7 @@ links to docs/tutorials/discussions and related software for Envoy
 ### concepts
 
 - https://blog.envoyproxy.io/service-mesh-data-plane-vs-control-plane-2774e720f7fc
+- https://www.redhat.com/en/topics/microservices/what-is-a-service-mesh
 
 ### reviews
 
