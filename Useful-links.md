@@ -48,6 +48,7 @@ links to docs/tutorials/discussions and related software for Envoy
 
 - https://alex.dzyoba.com/blog/envoy/
 
-### mtls
+### tls
 
 - https://stackoverflow.com/questions/64567201/configuring-envoy-to-skip-mtls-on-a-specific-http-route
+- https://farcaller.net/how-to-configure-https-backends-in-envoy/
