@@ -56,3 +56,7 @@ links to docs/tutorials/discussions and related software for Envoy
 ### deployment
 
 - https://dropbox.tech/infrastructure/how-we-migrated-dropbox-from-nginx-to-envoy
+
+### observability
+
+- https://medium.com/better-programming/using-envoy-proxy-to-improve-reliability-security-and-observability-of-microservices-85032e08d3f4
