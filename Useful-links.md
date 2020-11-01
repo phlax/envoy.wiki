@@ -52,3 +52,7 @@ links to docs/tutorials/discussions and related software for Envoy
 
 - https://stackoverflow.com/questions/64567201/configuring-envoy-to-skip-mtls-on-a-specific-http-route
 - https://farcaller.net/how-to-configure-https-backends-in-envoy/
+
+### deployment
+
+- https://dropbox.tech/infrastructure/how-we-migrated-dropbox-from-nginx-to-envoy
