@@ -8,6 +8,7 @@ links to docs/tutorials/discussions and related software for Envoy
 
 - https://github.com/envoyproxy/protoc-gen-validate
 - https://github.com/chrusty/protoc-gen-jsonschema
+- https://medium.com/better-programming/understanding-protocol-buffers-43c5bced0d47
 
 ### control planes
 
