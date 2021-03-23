@@ -27,6 +27,8 @@ Produce a VSCode plugin that provides
 - currently `yaml-language-server` doesnt handle `"@type"` properly
     - user has to input the `"@type"` correctly from the outset or autocomplete/hover stops working
     - my guess is that we will have to resolve this ourselves and have it included upstream
+- conditional schema is a little bit buggy
+    - see https://github.com/redhat-developer/vscode-yaml/issues/438 for issue
 - formatting rst descriptions
     - comments in the proto files are converted to descriptions that are shown when user hovers
     - as raw text this makes the descriptions unhelpful and full of raw rst
