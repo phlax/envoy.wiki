@@ -18,6 +18,7 @@ Produce a VSCode plugin that provides
 
 - should we provide jsonschema for config types other than Bootstrap ?
     - this is necessary if using one of the `DS` methods to push config
+- im also wondering about versions and strictness etc
 
 ### challenges
 
